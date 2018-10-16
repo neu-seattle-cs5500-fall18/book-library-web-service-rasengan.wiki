@@ -13,3 +13,20 @@ Things that didn't go well:
 Things to improve:
 1. Identifying how to distribute & assign tasks to team members.
 
+##  [Week of 25/18](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-rasengan/milestone/2)
+### Sprint Retrospective:
+Date: 10/01/18
+
+Team Members: Aditya Rathi, Survi Satpathy
+
+Things that went well:
+Adding postgres sqlalchemy dependency in the project
+
+Things that didn't go well:
+Took too much time resolving dependency issues
+
+Things to improve:
+Depedency management
+
+
+
