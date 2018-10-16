@@ -44,4 +44,19 @@ Things that didn't go well:
 Things to improve:
 * Checking interoperability between modules
 
+##  [Week of 10/09](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-rasengan/milestone/2)
+### Sprint Retrospective:
+Date: 10/15/18
+
+Team Members: Aditya Rathi, Survi Satpathy
+
+Things that went well:
+* Integrating Flas Restplus with the project
+
+Things that didn't go well:
+* Took a lot of time to understand Flask Restplus module
+
+Things to improve:
+* Maintaining modularity in the project
+
 
