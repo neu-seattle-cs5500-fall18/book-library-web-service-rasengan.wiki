@@ -51,7 +51,7 @@ Date: 10/15/18
 Team Members: Aditya Rathi, Survi Satpathy
 
 Things that went well:
-* Integrating Flas Restplus with the project
+* Integrating Flask Restplus with the project
 
 Things that didn't go well:
 * Took a lot of time to understand Flask Restplus module
