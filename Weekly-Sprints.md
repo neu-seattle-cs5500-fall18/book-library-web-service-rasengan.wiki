@@ -13,7 +13,7 @@ Things that didn't go well:
 Things to improve:
 * Identifying how to distribute & assign tasks to team members.
 
-##  [Week of 25/18](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-rasengan/milestone/2)
+##  [Week of 09/25](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-rasengan/milestone/2)
 ### Sprint Retrospective:
 Date: 10/01/18
 
@@ -28,5 +28,20 @@ Things that didn't go well:
 Things to improve:
 * Dependency management
 
+##  [Week of 10/02](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-rasengan/milestone/2)
+### Sprint Retrospective:
+Date: 10/08/18
+
+Team Members: Aditya Rathi, Survi Satpathy
+
+Things that went well:
+* Adding db crud operations
+* Resolving db_create_all issue with blueprints
+
+Things that didn't go well:
+* Missing out adding context for db operations
+
+Things to improve:
+* Checking interoperability between modules
 
 
