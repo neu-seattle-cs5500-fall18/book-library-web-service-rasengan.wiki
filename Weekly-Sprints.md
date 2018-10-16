@@ -35,7 +35,7 @@ Date: 10/08/18
 Team Members: Aditya Rathi, Survi Satpathy
 
 Things that went well:
-* Adding db crud operations
+* Adding database CRUD operations
 * Resolving db_create_all issue with blueprints
 
 Things that didn't go well:
